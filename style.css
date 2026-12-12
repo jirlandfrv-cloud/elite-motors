@@ -1,0 +1,444 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: white;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+
+header {
+    background-color: #101010;
+    color: white;
+    padding: 25px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid gold;
+}
+
+header h1 {
+    color: gold;
+    font-size: 28px;
+    letter-spacing: 3px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: gold;
+}
+
+
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+.hero {
+    text-align: center;
+    padding: 120px 20px;
+    background-color: lightblue;
+}
+
+.hero h2 {
+    color: gold;
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.button {
+    background-color: gold;
+    color: black;
+    padding: 15px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+#cars {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+#cars h2 {
+    color: gold;
+    margin-bottom: 30px;
+}
+
+.car {
+    background-color: #252525;
+    padding: 30px;
+    margin: 15px auto;
+    max-width: 500px;
+    border-radius: 10px;
+}
+
+.car h3 {
+    color: gold;
+    margin-bottom: 10px;
+}
+
+#about {
+    text-align: center;
+    padding: 50px;
+}
+
+footer {
+    background-color: black;
+    text-align: center;
+    padding: 30px;
+    color: gold;
+}
+.car img {
+    width: 100%;
+    max-width: 400px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+/* Luxury showroom design */
+
+body {
+    background-color: #101010;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+.car {
+    background-color: #1c1c1c;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 12px;
+    text-align: center;
+    border: 1px solid gold;
+}
+
+.car img {
+    width: 100%;
+    max-width: 400px;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.car h2 {
+    color: gold;
+}
+
+.car p {
+    color: #cccccc;
+}
+.hero {
+    background-color: #101010;
+    color: white;
+}
+
+.hero h1 {
+    color: gold;
+}
+.car-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.car {
+    margin: 0;
+    width: 100%;
+}
+
+@media (max-width: 700px) {
+    .car-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+.hero {
+    background-color: #101010;
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h2 {
+    color: gold;
+    font-size: 32px;
+}
+
+.hero p {
+    color: #cccccc;
+    font-size: 18px;
+}
+
+.hero .button {
+    display: inline-block;
+    background-color: gold;
+    color: black;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 6px;
+    margin-top: 15px;
+}
+
+.hero .button:hover {
+    background-color: white;
+}
+
+.car-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.car {
+    margin: 0;
+    width: auto;
+}
+
+#cars > h2 {
+    text-align: center;
+    color: gold;
+    margin-top: 40px;
+}
+
+@media (max-width: 700px) {
+    .car-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+.price {
+    color: gold;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+.car-button {
+    display: inline-block;
+    background: gold;
+    color: black;
+    padding: 12px 22px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.car-button:hover {
+    background: white;
+}
+
+.contact {
+    background-color: #1c1c1c;
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+    margin-top: 50px;
+    border-top: 2px solid gold;
+}
+
+.contact h2 {
+    color: gold;
+    font-size: 30px;
+}
+.about {
+    background-color: #101010;
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.about h2 {
+    color: gold;
+    font-size: 30px;
+}
+
+.about p {
+    max-width: 700px;
+    margin: 20px auto;
+    line-height: 1.8;
+    color: #cccccc;
+}
+.footer {
+    background-color: #000000;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+    border-top: 2px solid gold;
+}
+
+.footer h3 {
+    color: gold;
+    letter-spacing: 3px;
+}
+
+.footer p {
+    color: #cccccc;
+    font-size: 14px;
+}
+.car {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.car:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(255, 215, 0, 0.25);
+}
+@media (max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px 10px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0;
+        font-size: 14px;
+    }
+
+    .hero h2 {
+        font-size: 25px;
+    }
+}
+.whatsapp-float {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #25D366;
+    color: white;
+    padding: 15px 20px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    z-index: 1000;
+}
+
+.whatsapp-float:hover {
+    background-color: #128C7E;
+}
+#carSearch {
+    display: block;
+    width: 80%;
+    max-width: 500px;
+    padding: 15px;
+    margin: 25px auto;
+    border: 2px solid gold;
+    border-radius: 8px;
+    font-size: 16px;
+}
+#carCount {
+    text-align: center;
+    color: gold;
+    font-weight: bold;
+    margin: 20px;
+}
+#loader {
+    position: fixed;
+    inset: 0;
+    background: #101010;
+    color: gold;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    transition: opacity 0.5s ease;
+}
+
+#loader p {
+    color: white;
+}
+.light-mode {
+    background-color: #f5f5f5;
+    color: #111;
+}
+
+.light-mode .car {
+    background-color: white;
+    color: #111;
+}
+
+.light-mode .hero,
+.light-mode .contact,
+.light-mode .about {
+    background-color: #e5e5e5;
+    color: #111;
+}
+
+.light-mode .hero p,
+.light-mode .about p,
+.light-mode .contact p {
+    color: #333;
+}
+#backToTop {
+    position: fixed;
+    bottom: 80px;
+    left: 20px;
+    background: gold;
+    color: black;
+    padding: 12px 18px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+    z-index: 1000;
+}
+#enquiryForm {
+    max-width: 500px;
+    margin: 25px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#enquiryForm input,
+#enquiryForm textarea {
+    padding: 14px;
+    border: 1px solid gold;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+#enquiryForm textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+#enquiryForm select {
+    padding: 14px;
+    border: 1px solid gold;
+    border-radius: 7px;
+    font-size: 15px;
+    background-color: white;
+}

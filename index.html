@@ -1,0 +1,203 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Elite Motors | Luxury Cars</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="loader">
+        <h1>ELITE MOTORS</h1>
+        <p>Preparing your luxury experience...</p>
+    </div>
+
+    <header>
+        <h1>ELITE MOTORS</h1>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#cars">Our Cars</a>
+            <a href="#about">About Us</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <button id="themeToggle" onclick="toggleTheme()">
+            Switch to Light Mode
+        </button>
+    </header>
+
+    <section class="hero">
+        <h2>THE WORLD OF LUXURY CARS</h2>
+        <p>Discover excellence. Experience luxury.</p>
+        <button onclick="welcomeMessage()" class="button">
+            Welcome
+        </button>
+        <a href="#cars" class="button">Explore Our Cars</a>
+    </section>
+
+    <section id="cars">
+        <h2>Featured Luxury Cars</h2>
+        <input
+    type="text"
+    id="carSearch"
+    placeholder="Search for a luxury car..."
+    onkeyup="searchCars()">
+    <button onclick="clearSearch()" class="car-button">
+        Clear Search
+    </button>
+    <p id="carCount">Showing 6 luxury cars</p>
+        <div class="car-container">
+    
+            <div class="car">
+                <img src="rolls-royce.jpg" alt="Rolls Royce">
+                <h2>Rolls-Royce</h2>
+                <p>Luxury, elegance and prestige.</p>
+                <p class="price">Price: $350,000</p>
+
+<p class="price">Price: Contact for pricing</p>
+<button class="car-button"
+onclick="showCarDetails('Rolls Royce')">
+View Details
+</button>
+
+            </div>
+    
+            <div class="car">
+                <img src="bentley.jpg" alt="Bentley Continental GT">
+                <h2>Bentley Continental GT</h2>
+                <p>Power, elegance and sophistication.</p>
+                <p class="price">Price: $250,000</p>
+
+                <button class="car-button" onclick="showCarDetails('Bentley Continental GT')">
+                    View Details
+                </button>
+
+            </div>
+    
+            <div class="car">
+                <img src="maybach.jpg" alt="Mercedes Maybach">
+                <h2>Mercedes-Maybach</h2>
+                <p>The ultimate executive luxury.</p>
+                <p class="price">Price: $230,000</p>
+
+                <button class="car-button" onclick="showCarDetails('Mercedes-Maybach')">
+                    View Details
+                </button>
+
+            </div>
+    
+            <div class="car">
+                <img src="lamborghini.jpg" alt="Lamborghini">
+                <h2>Lamborghini Aventador</h2>
+                <p>Pure power and performance.</p>
+                <p class="price">Price: $300,000</p>
+
+                <button class="car-button" onclick="showCarDetails('Lamborghini')">
+                    View Details
+                </button>
+
+            </div>
+    
+            <div class="car">
+                <img src="bugatti.jpg" alt="Bugatti Chiron">
+                <h2>Bugatti Chiron</h2>
+                <p>Power, performance and prestige.</p>
+                <p class="price">Price: $3,000,000</p>
+
+                <button class="car-button" onclick="showCarDetails('Bugatti')">
+                    View Details
+                </button>
+
+            </div>
+    
+            <div class="car">
+                <img src="revuelto.jpg" alt="Lamborghini Revuelto">
+                <h2>Lamborghini Revuelto</h2>
+                <p>A masterpiece of modern engineering.</p>
+                <p class="price">Price: $600,000</p>
+
+                <button class="car-button" onclick="showCarDetails('Lamborghini Revuelto')">
+                    View Details
+                </button>
+
+            </div>
+    
+        </div>
+    </section>
+    <section id="about" class="about">
+        <h2>About ELITE MOTORS</h2>
+        <p>
+            ELITE MOTORS brings you a world of exceptional luxury cars.
+            We showcase prestigious brands, outstanding design, and
+            world-class performance.
+        </p>
+    </section>
+    
+
+    <section id="about">
+        <h2>About Elite Motors</h2>
+        <p>Your destination for exceptional luxury automobiles.</p>
+    </section>
+
+    <footer id="contact">
+        <p>Contact Elite Motors</p>
+        <p>© 2026 Elite Motors</p>
+    </footer>
+
+<section id="contact" class="contact">
+    <h2>Contact ELITE MOTORS</h2>
+    <p>Interested in one of our luxury cars?</p>
+    <p>Get in touch with our sales team.</p>
+
+    <a href="mailto:info@elitemotors.com" class="car-button">
+        Contact Us
+    </a>
+    <a href="https://wa.me/237651486740"
+   class="car-button"
+   target="_blank">
+   Chat With Us on WhatsApp
+</a>
+<h3>Send Us an Enquiry</h3>
+
+<form id="enquiryForm">
+    <input type="text" id="customerName"
+        placeholder="Your Full Name" required>
+
+    <input type="email" id="customerEmail"
+        placeholder="Your Email Address" required>
+
+        <select id="interestedCar" required>
+            <option value="">Select a luxury car</option>
+            <option value="Rolls Royce">Rolls Royce</option>
+            <option value="Bentley Continental GT">Bentley Continental GT</option>
+            <option value="Mercedes-Maybach">Mercedes-Maybach</option>
+            <option value="Lamborghini">Lamborghini</option>
+            <option value="Bugatti">Bugatti</option>
+            <option value="Lamborghini Revuelto">Lamborghini Revuelto</option>
+        </select>
+
+    <textarea id="customerMessage"
+        placeholder="Write your message" required></textarea>
+
+    <button type="submit" class="car-button">
+        Submit Enquiry
+    </button>
+</form>
+</section>
+<footer class="footer">
+    <h3>ELITE MOTORS</h3>
+    <p>Experience the extraordinary.</p>
+    <p>&copy; 2026 ELITE MOTORS. All rights reserved.</p>
+</footer>
+<a href="https://wa.me/237651486740"
+   class="whatsapp-float"
+   target="_blank">
+   WhatsApp
+</a>
+<script src="script.js"></script>
+<button id="backToTop" onclick="scrollToTop()">
+    ↑ Back to Top
+</button>
+
+
+</body>
+</html>
