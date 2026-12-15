@@ -111,3 +111,225 @@ document.getElementById("enquiryForm").addEventListener("submit", function(event
 
     this.reset();
 });
+let dealerName = "ELITE MOTORS";
+let totalCars = 6;
+
+console.log(dealerName);
+console.log(totalCars);
+let carBrand = "Bugatti";
+let bugattiPrice = 3000000;
+
+console.log("Our featured car is " + carBrand);
+console.log("Its price is $" + bugattiPrice);
+function welcomeCustomer() {
+    console.log("Welcome to ELITE MOTORS!");
+    console.log("Discover the world's finest luxury cars.");
+    console.log("Thank you for choosing ELITE MOTORS!");
+}
+
+welcomeCustomer();
+function greetCustomer(customerName) {
+    console.log("Welcome to ELITE MOTORS, " + customerName + "!");
+}
+
+greetCustomer("Jirland");
+greetCustomer("Michael");
+greetCustomer("hiro5");
+function calculateDiscountedPrice(price, discount) {
+    return price - discount;
+}
+
+let finalBugattiPrice = calculateDiscountedPrice(3000000, 200000);
+
+console.log("Original price: $3,000,000");
+console.log("Discount: $200,000");
+console.log("Final price: $" + finalBugattiPrice);
+let cars = [
+    "Rolls Royce",
+    "Bentley",
+    "Mercedes-Maybach",
+    "Lamborghini",
+    "Bugatti",
+    "Revuelto"
+];
+
+console.log(cars);
+console.log(cars[0]);
+console.log(cars[4]);
+console.log(cars.length);
+cars.push("Ferrari");
+
+console.log(cars);
+console.log(cars.length);
+cars.pop();
+
+console.log(cars);
+console.log(cars.length);
+for (let i = 0; i < cars.length; i++) {
+    console.log(cars[i]);
+}
+let luxuryCar = {
+    brand: "Rolls Royce",
+    model: "Phantom",
+    price: 350000,
+    color: "Black"
+};
+
+console.log(luxuryCar);
+console.log(luxuryCar.brand);
+console.log(luxuryCar.price);
+let showroom = [
+    {
+        brand: "Rolls Royce",
+        price: 350000
+    },
+    {
+        brand: "Bentley",
+        price: 250000
+    },
+    {
+        brand: "Bugatti",
+        price: 3000000
+    }
+];
+
+showroom.forEach(function(car) {
+    console.log(car.brand + " costs $" + car.price);
+});
+let mostExpensive = showroom[0];
+
+showroom.forEach(function(car) {
+    if (car.price > mostExpensive.price) {
+        mostExpensive = car;
+    }
+});
+
+console.log("Most expensive car: " + mostExpensive.brand);
+console.log("Price: $" + mostExpensive.price);
+function searchCar(carName) {
+    let result = showroom.find(function(car) {
+        return car.brand.toLowerCase() === carName.toLowerCase();
+    });
+
+    if (result) {
+        console.log("Car found: " + result.brand);
+        console.log("Price: $" + result.price);
+    } else {
+        console.log("Sorry, car not found.");
+    }
+}
+
+searchCar("Ferrari");
+console.log("Total cars in showroom: " + showroom.length);
+showroom.push({
+    brand: "Ferrari",
+    price: 500000
+});
+
+console.log("Updated showroom:", showroom);
+console.log("Total cars in showroom: " + showroom.length);
+let updatedMostExpensive = showroom[0];
+
+showroom.forEach(function(car) {
+    if (car.price > updatedMostExpensive.price) {
+        updatedMostExpensive = car;
+    }
+});
+
+console.log("Most expensive car: " + updatedMostExpensive.brand);
+console.log("Price: $" + updatedMostExpensive.price);
+let sortedShowroom = [...showroom];
+
+sortedShowroom.sort(function(a, b) {
+    return a.price - b.price;
+});
+
+console.log("Cars from cheapest to most expensive:");
+
+sortedShowroom.forEach(function(car) {
+    console.log(car.brand + " - $" + car.price);
+});
+function findCarsWithinBudget(budget) {
+    let results = showroom.filter(function(car) {
+        return car.price <= budget;
+    });
+
+    console.log("Your budget is: $" + budget);
+    console.log("Cars you can afford:");
+
+    results.forEach(function(car) {
+        console.log(car.brand + " - $" + car.price);
+    });
+}
+
+findCarsWithinBudget(3000000);
+ function letCustomerChooseCar() {
+    let chosenName = prompt("Which car would you like?");
+
+    let selectedCar = showroom.find(function(car) {
+        return car.brand.toLowerCase() === chosenName.toLowerCase();
+    });
+
+    if (selectedCar) {
+        alert("You selected: " + selectedCar.brand +
+              "\nPrice: $" + selectedCar.price);
+    } else {
+        alert("Sorry, this car is not available.");
+    }
+}
+
+document.getElementById("chooseCarBtn").addEventListener("click", function() {
+
+    let selectedName = document.getElementById("carChoice").value;
+    let resultArea = document.getElementById("carResult");
+
+    if (selectedName === "") {
+        resultArea.textContent = "Please select a car first.";
+        return;
+    }
+
+    let selectedCar = showroom.find(function(car) {
+        return car.brand.toLowerCase() === selectedName.toLowerCase();
+    });
+
+    if (selectedCar) {
+        resultArea.textContent = "You selected " + selectedCar.brand +
+            " | Price: $" + selectedCar.price;
+    } else {
+        resultArea.textContent = "Sorry, car not found.";
+    }
+
+});
+
+document.getElementById("enquireWhatsAppBtn").addEventListener("click", function() {
+
+    let customerName = document.getElementById("customerName").value;
+    let customerPhone = document.getElementById("customerPhone").value;
+    let selectedName = document.getElementById("carChoice").value;
+
+    if (customerName === "" || customerPhone === "" || selectedName === "") {
+        alert("Please enter your name, phone number and select a car.");
+        return;
+    }
+
+    let selectedCar = showroom.find(function(car) {
+        return car.brand.toLowerCase() === selectedName.toLowerCase();
+    });
+
+    if (!selectedCar) {
+        alert("Sorry, car not found.");
+        return;
+    }
+
+    let message = "Hello ELITE MOTORS!\n" +
+        "My name is " + customerName + ".\n" +
+        "My phone number is " + customerPhone + ".\n" +
+        "I am interested in the " + selectedCar.brand + ".\n" +
+        "Listed price: $" + selectedCar.price;
+
+    let whatsappURL = "https://wa.me/237651486740?text=" +
+        encodeURIComponent(message);
+
+    window.open(whatsappURL, "_blank");
+
+});

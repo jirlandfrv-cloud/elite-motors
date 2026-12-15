@@ -442,3 +442,52 @@ body {
     font-size: 15px;
     background-color: white;
 }
+
+/* ELITE MOTORS CAR SELECTOR */
+
+#car-selector {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+    margin: 40px auto;
+    border: 1px solid #c9a227;
+    border-radius: 12px;
+    max-width: 900px;
+}
+
+#car-selector h2 {
+    color: #d4af37;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+#carChoice {
+    padding: 14px;
+    width: 250px;
+    border-radius: 6px;
+    border: 1px solid #d4af37;
+    font-size: 16px;
+}
+
+#chooseCarBtn {
+    background: #d4af37;
+    color: #111;
+    padding: 14px 25px;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-left: 10px;
+}
+
+#chooseCarBtn:hover {
+    background: white;
+}
+
+#carResult {
+    color: #d4af37;
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 25px;
+}
